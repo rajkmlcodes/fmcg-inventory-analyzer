@@ -1,4 +1,5 @@
 # Inventory Analyzer – FMCG & Quick Commerce Operations Portal
+![Inventory Analyzer Dashboard](inventory-analyzer-dashboard.webp)
 
 🚀 **[Live Demo – Open Inventory Analyzer](https://script.google.com/macros/s/AKfycbxTV-2bEn7Z_92po0ccfrenQveHA8fi90maO4tHdkrkoZvhQ0JGFtgL9t4qLK1PQqVsww/exec)**
 
