@@ -1,5 +1,7 @@
 # Inventory Analyzer – FMCG & Quick Commerce Operations Portal
 
+🚀 **[Live Demo – Open Inventory Analyzer](https://script.google.com/macros/s/AKfycbxTV-2bEn7Z_92po0ccfrenQveHA8fi90maO4tHdkrkoZvhQ0JGFtgL9t4qLK1PQqVsww/exec)**
+
 A browser-based inventory analysis tool concept built for FMCG warehouses, dark stores and quick-commerce operations. It turns uploaded Excel/CSV inventory data into an operational view of batch-level stock, expiry exposure, dispatch eligibility, FEFO priorities and stock ageing.
 
 > **Project type:** Portfolio / demonstration project  
